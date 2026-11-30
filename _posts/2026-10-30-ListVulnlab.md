@@ -44,7 +44,7 @@ The difficulty changes might be changed around. For example on Vulnlab (build) w
 - Sendai
 - Phantom
 - Rainbow
-- Build
+- Build [somisec](https://somisec.github.io/posts/Build/ "Build Writeup")
 - VulnCicada
 
 #### Hard
