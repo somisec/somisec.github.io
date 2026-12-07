@@ -11,10 +11,9 @@ media_subpath: /assets/posts/vulnlab
 ## Why this post
 
 I got a new goal, I wanna do. Its to complete all the machines that where posted from vulnlab and aswell post writeups. This will take a while to do but thats fine.
-I wanted to buy a subscription to vulnlab to play the machines and chains due to them being overall more realistic and imo better. But when I was gonna buy, Hackthebox made a announcement that they were acquiring Vulnlab. So I made the decision to stay on the Hackthebox platform then. I also have probably missed some machines. The chains and prolabs are not included here as they cost alot and im unsure if Im going to do those. By the time im writing this there is 2 mini pro labs that are free. If I get the time I can write and do them aswell. Hackthebox is changing alot about the chains so no promises.
+I wanted to buy a subscription to vulnlab to play the machines and chains due to them being overall more realistic and imo better. But when I was gonna buy, Hackthebox made a announcement that they were acquiring Vulnlab. So I made the decision to stay on the Hackthebox platform then. I also have probably missed some machines. The chains and prolabs are not included here as they cost alot and im unsure if Im going to do those. By the time im writing this there is 2 mini pro labs that are free (from VL). If I get the time I can write and do them aswell. Hackthebox is changing alot about the chains so no promises.
 
 The difficulty changes might be changed around. For example on Vulnlab (build) was rated as easy rated. But on Hackthebox it was rated as medium.
-
 
 #### Easy
 
@@ -36,7 +35,7 @@ The difficulty changes might be changed around. For example on Vulnlab (build) w
 - Slonik
 - Breach [somisec](https://somisec.github.io/posts/Breach/ "Breach Writeup")
 - Bamboo
-- Job
+- Job [somisec](https://somisec.github.io/posts/Job/ "Job Writeup")
 - Watcher
 - BabyTwo [somisec](https://somisec.github.io/posts/BabyTwo/ "BabyTwo Writeup")
 - Delegate [somisec](https://somisec.github.io/posts/Delegate/ "Delegate Writeup")
